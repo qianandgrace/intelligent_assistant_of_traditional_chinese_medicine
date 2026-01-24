@@ -22,6 +22,4 @@ def remove_english(input_file, output_file):
         print(f"处理出错：{str(e)}")
 
 if __name__ == "__main__":
-    input_path = 'input.txt'  # 输入文件路径
-    output_path = 'output.txt'  # 输出文件路径
-    remove_english(input_path, output_path)
+    pass

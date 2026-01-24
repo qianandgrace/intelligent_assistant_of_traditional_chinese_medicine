@@ -7,3 +7,5 @@
 气机阻滞证 syndrome/pattern of obstructed qi movement
 泛指因各种原因导致气机不畅，或气郁而不散，阻滞脏腑、经络、官窍等所引起的一类证候。
 数据清理完成后，保存到assets/clean_data文件夹中
+
+# 文档分块和向量化处理
